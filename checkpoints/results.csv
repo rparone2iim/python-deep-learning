@@ -1,0 +1,7 @@
+,best_epoch,val_loss,val_acc,val_auc,minutes
+cnn_maison,18.0,0.577,0.697,0.769,3.0
+resnet18_finetune,12.0,0.765,0.792,0.861,5.5
+efficientnet_b0_finetune,14.0,0.597,0.793,0.875,6.1
+resnet18_de_zero,13.0,0.593,0.7,0.756,5.4
+resnet18_gele,13.0,0.605,0.657,0.735,1.4
+resnet18_finetune_sans_aug,20.0,0.874,0.762,0.839,5.3
